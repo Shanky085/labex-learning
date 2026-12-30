@@ -52,6 +52,16 @@ A navigable index of the documented LabEx activity history. Detailed notes are s
 | 29 | [Arithmetic Operations in Shell](../labs/shell/29-arithmetic-operations-in-shell.md) | — | Bash arithmetic and executable scripts. |
 | 34 | [Hello Bash](../labs/shell/34-hello-bash.md) | — | Creating, executing, and inspecting a Bash script. |
 
+## Python
+
+| # | Lab | Completed | Notes |
+|---:|---|---|---|
+| 36 | [Space Mission Management System](../labs/python/36-space-mission-management-system.md) | 2026-12-30 | Course-final challenge involving functions and data structures. A prior activity with the same name is visible in LabEx history. |
+
+## Daily reports
+
+- [2026-12-30](daily/2026-12-30.md) — 1 verified activity and 2 course certificates.
+
 ## Notes
 
 - `—` means the completion date was not available from the retained history.
