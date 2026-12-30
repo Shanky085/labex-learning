@@ -4,11 +4,22 @@ A public record of my hands-on Linux, Git, Shell/Bash, and Python practice throu
 
 ## Progress
 
-- **39 documented activity entries**
-- **4 learning areas:** Linux, Git, Shell, Python
-- **Repeated activities:** Identified explicitly in the history, including refreshed NumPy practice.
+Latest verified snapshot: 2026-12-31 (IST).
 
-**Latest verified LabEx snapshot (checked 2026-12-31):** 101 labs, 119 skills, 12 badges, and 2 confirmed course certificates. These are platform totals, not the number of documented entries.
+| Metric | Status |
+|---|---:|
+| Total LabEx completion events (including repeated practice) | 101 |
+| Distinct LabEx labs completed | Not yet verified |
+| Documented activity entries in this repository | 39 |
+| Skills acquired | 119 |
+| Badges earned | 12 |
+| Course certificates earned | 2 |
+| Learning areas documented | 4 |
+| Lab Master badge | Pending |
+
+### Lab Master milestone
+
+The Lab Master target is 100 distinct completed labs, as reported by the learner. The 101 completion events include repeated practice and do not establish that the distinct-lab requirement has been met. The account-wide distinct count and number remaining are not yet verified.
 
 The history is based on the LabEx activity records and completion summaries available to me. Missing historical entries are intentionally not guessed.
 
@@ -71,7 +82,9 @@ labex-learning/
 
 ## Notes on the History
 
-Repeated lab names can represent retry activity rather than a new topic. The second **Getting Started with Linux** entry is retained and labeled as a retry.
+Repeated practice is intentional and useful for mastering concepts. It contributes to activity history, but must not be counted as another distinct lab. The second **Getting Started with Linux** entry and the recent repeat NumPy activities are retained and labeled accordingly. Older entries with an unknown prior-completion status remain unclassified.
+
+For future syncs, log each new dated event only once, compare lab identity (canonical URL or lab ID whenever available), distinguish newly completed labs from repeated practice and leave uncertain cases unclassified. A lab newly documented in this repository is not necessarily newly completed on LabEx. Never derive the account-wide distinct count from a partial history.
 
 Completion dates are included only where they are documented. No dates, lab names, or technical takeaways are invented to make the record look complete.
 
