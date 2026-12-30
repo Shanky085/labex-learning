@@ -4,11 +4,11 @@ A public record of my hands-on Linux, Git, Shell/Bash, and Python practice throu
 
 ## Progress
 
-- **36 documented activity entries**
+- **39 documented activity entries**
 - **4 learning areas:** Linux, Git, Shell, Python
-- **1 recorded retry:** Getting Started with Linux
+- **Repeated activities:** Identified explicitly in the history, including refreshed NumPy practice.
 
-**Latest verified LabEx snapshot (2026-12-30):** 98 labs, 117 skills, 12 badges, and 2 confirmed course certificates. These are platform totals, not the number of documented entries.
+**Latest verified LabEx snapshot (checked 2026-12-31):** 101 labs, 119 skills, 12 badges, and 2 confirmed course certificates. These are platform totals, not the number of documented entries.
 
 The history is based on the LabEx activity records and completion summaries available to me. Missing historical entries are intentionally not guessed.
 
@@ -24,7 +24,7 @@ Repository initialization, staging and commits, staged diff inspection, branchin
 Variables, command substitution, arithmetic, command-line arguments, conditional logic, arrays, simple inventory-style scripting, executable scripts, and basic Bash program structure.
 
 ### Python
-Practical functions and data structures through the final Quick Start with Python challenge.
+Practical functions and data structures through the final Quick Start with Python challenge; NumPy array creation, indexing and tabular data import.
 
 ## Certificates
 
@@ -50,7 +50,10 @@ labex-learning/
 │   │   ├── 25-finding-the-pirates-treasure.md
 │   │   └── ...
 │   └── python/
-│       └── 36-space-mission-management-system.md
+│       ├── 36-space-mission-management-system.md
+│       ├── 37-numpy-array-creation.md
+│       ├── 38-numpy-indexing-on-ndarrays.md
+│       └── 39-numpy-io-genfromtxt.md
 └── progress/
     ├── lab-history.md
     └── daily/
@@ -74,4 +77,4 @@ Completion dates are included only where they are documented. No dates, lab name
 
 ## Current Scope
 
-The repository currently documents activity entries 1–36 from the available history. The latest daily log is linked in the history index. Additional historical entries can be added later when their names, dates, and summaries are recovered, without duplicating known records.
+The repository currently documents activity entries 1–39 from the available history. The latest daily log is linked in the history index. Additional historical entries can be added later when their names, dates, and summaries are recovered, without duplicating known records.
