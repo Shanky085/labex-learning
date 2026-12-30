@@ -57,10 +57,13 @@ A navigable index of the documented LabEx activity history. Detailed notes are s
 | # | Lab | Completed | Notes |
 |---:|---|---|---|
 | 36 | [Space Mission Management System](../labs/python/36-space-mission-management-system.md) | 2026-12-30 | Course-final challenge involving functions and data structures. A prior activity with the same name is visible in LabEx history. |
+| 37 | [NumPy Array Creation](../labs/python/37-numpy-array-creation.md) | 2026-12-30 | Repeated practice: earlier entries for this title appear on December 26. Creating arrays from Python sequences and NumPy constructors; understanding multidimensional arrays. |
+| 38 | [NumPy Indexing on ndarrays](../labs/python/38-numpy-indexing-on-ndarrays.md) | 2026-12-30 | Repeated practice: an earlier entry for this title appears on December 26. Selecting and modifying array elements using indexing, slicing and Boolean masks. |
+| 39 | [NumPy IO Genfromtxt](../labs/python/39-numpy-io-genfromtxt.md) | 2026-12-30 | New course activity compared with the previous sync. Importing tabular data using NumPy's `genfromtxt`, working with delimiters, headers, column selection and missing values. |
 
 ## Daily reports
 
-- [2026-12-30](daily/2026-12-30.md) — 1 verified activity and 2 course certificates.
+- [2026-12-30](daily/2026-12-30.md) — 4 verified activities and 2 course certificates.
 
 ## Notes
 
