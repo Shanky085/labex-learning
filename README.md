@@ -1,12 +1,14 @@
 # LabEx Learning Journey
 
-A public record of my hands-on Linux, Git, and Shell/Bash practice through LabEx.
+A public record of my hands-on Linux, Git, Shell/Bash, and Python practice through LabEx.
 
 ## Progress
 
-- **35 documented activity entries**
-- **3 learning areas:** Linux, Git, Shell
+- **36 documented activity entries**
+- **4 learning areas:** Linux, Git, Shell, Python
 - **1 recorded retry:** Getting Started with Linux
+
+**Latest verified LabEx snapshot (2026-12-30):** 98 labs, 117 skills, 12 badges, and 2 confirmed course certificates. These are platform totals, not the number of documented entries.
 
 The history is based on the LabEx activity records and completion summaries available to me. Missing historical entries are intentionally not guessed.
 
@@ -20,6 +22,14 @@ Repository initialization, staging and commits, staged diff inspection, branchin
 
 ### Shell / Bash
 Variables, command substitution, arithmetic, command-line arguments, conditional logic, arrays, simple inventory-style scripting, executable scripts, and basic Bash program structure.
+
+### Python
+Practical functions and data structures through the final Quick Start with Python challenge.
+
+## Certificates
+
+- Quick Start with Linux — issued 2026-12-30.
+- Quick Start with Python — issued 2026-12-30.
 
 ## Repository Structure
 
@@ -35,12 +45,16 @@ labex-learning/
 │   │   ├── 17-time-machine-identity-configuration.md
 │   │   ├── 18-working-with-files-and-staging-area.md
 │   │   └── ...
-│   └── shell/
-│       ├── 24-working-with-shell-variables.md
-│       ├── 25-finding-the-pirates-treasure.md
-│       └── ...
+│   ├── shell/
+│   │   ├── 24-working-with-shell-variables.md
+│   │   ├── 25-finding-the-pirates-treasure.md
+│   │   └── ...
+│   └── python/
+│       └── 36-space-mission-management-system.md
 └── progress/
-    └── lab-history.md
+    ├── lab-history.md
+    └── daily/
+        └── 2026-12-30.md
 ```
 
 ## Navigation
@@ -48,6 +62,8 @@ labex-learning/
 - [`labs/linux/`](labs/linux/) — individual Linux lab notes
 - [`labs/git/`](labs/git/) — individual Git lab notes
 - [`labs/shell/`](labs/shell/) — individual Shell/Bash lab notes
+- [`labs/python/`](labs/python/) — individual Python lab notes
+- [`progress/daily/`](progress/daily/) — dated learning reports
 - [`progress/lab-history.md`](progress/lab-history.md) — central index linking to every documented lab
 
 ## Notes on the History
@@ -58,4 +74,4 @@ Completion dates are included only where they are documented. No dates, lab name
 
 ## Current Scope
 
-The repository currently documents Labs 1–35 from the available history. Additional historical entries can be added later when their names and summaries are recovered.
+The repository currently documents activity entries 1–36 from the available history. The latest daily log is linked in the history index. Additional historical entries can be added later when their names, dates, and summaries are recovered, without duplicating known records.
