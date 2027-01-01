@@ -2,7 +2,7 @@
 
 A navigable index of the documented LabEx activity history. Detailed notes are split by learning area under `labs/`, with one Markdown file per documented activity entry. Repeated practice is retained as a separate event, not as an additional distinct lab.
 
-**Progress accounting:** 110 account-wide completion events (including repeats), 47 repository activity entries, and an unverified account-wide distinct lab count as of the 2027-01-01 sync. Profile counts reflect the live public snapshot (125 skills, 12 badges, 131 days); three certificates are confirmed, including NumPy for Beginners (8/8 confirmed by certificate). Lab Master remains pending; the target is 100 distinct completed labs.
+**Progress accounting:** 110 account-wide completion events (including repeats), 48 repository activity entries, and an unverified account-wide distinct lab count as of the 2027-01-02 sync. Profile counts reflect the live public snapshot (125 skills, 12 badges, 131 days); three certificates are confirmed, including NumPy for Beginners (8/8 confirmed by certificate and public course progress). Lab Master remains pending; the target is 100 distinct completed labs.
 
 ## Linux
 
@@ -70,13 +70,15 @@ A navigable index of the documented LabEx activity history. Detailed notes are s
 | 45 | [Use VS Code for Python Development](../labs/python/45-use-vs-code-for-python-development.md) | 2027-01-01 | Newly documented; repeat status unverified | Python development workflow in Visual Studio Code. |
 | 46 | [Write a Simple Python Program](../labs/python/46-write-a-simple-python-program.md) | 2027-01-01 | Newly documented; repeat status unverified | Writing and debugging a basic Python program. |
 | 47 | [Character Encoding in Python](../labs/python/47-character-encoding-in-python.md) | 2027-01-01 | Newly documented; repeat status unverified | Character encoding and representing text in Python. |
+| 48 | [Introduction To Sympy Library And Solution Of Linear Equations](../labs/python/48-introduction-to-sympy-and-linear-equations.md) | 2026-12-30 | Historical event documented on January 2; repeat status unverified | Symbolic equations using SymPy. |
 
 ## Daily reports
 
-- [2026-12-30](daily/2026-12-30.md) — Six documented activity events and two course certificates; an additional SymPy event is visible in history but not yet written up.
+- [2026-12-30](daily/2026-12-30.md) — Seven documented activity events (including the historical SymPy backfill) and two course certificates.
 
 - [2026-12-31](daily/2026-12-31.md) — NumPy Copies and Views; earlier confirmations reconciled with platform dates.
 - [2027-01-01](daily/2027-01-01.md) — Five verified documented activity events (two NumPy and three Python), NumPy course certificate, OOP revision planned.
+- [2027-01-02](daily/2027-01-02.md) — No new completion events; verified public course progress and three certificates, historical SymPy note added.
 
 ## Notes
 
