@@ -1,6 +1,7 @@
 # LabEx — NumPy Universal Functions
 
-**Confirmed by:** 2027-01-01 (IST; exact LabEx activity date/time unavailable)  
+**Confirmed by:** 2027-01-01 (IST)  
+**Activity timestamp:** 2027-01-01 14:17:36 (as displayed by LabEx; timezone not specified)  
 **Course:** [NumPy for Beginners](https://labex.io/courses/numpy-for-beginners)  
 **Activity:** [NumPy Universal Functions](https://labex.io/labs/numpy-numpy-universal-functions-596345)  
 **Status:** Completed  
