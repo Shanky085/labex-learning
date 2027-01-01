@@ -1,6 +1,7 @@
 # LabEx — NumPy Broadcasting
 
-**Confirmed by:** 2026-12-31 (IST; exact LabEx activity date/time unavailable)  
+**Confirmed by:** 2026-12-31 (IST)  
+**Activity timestamp:** 2026-12-30 21:19:39 (as displayed by LabEx; timezone not specified)  
 **Course:** [NumPy for Beginners](https://labex.io/courses/numpy-for-beginners)  
 **Activity:** [NumPy Broadcasting](https://labex.io/labs/numpy-numpy-broadcasting-596342)  
 **Status:** Completed  
