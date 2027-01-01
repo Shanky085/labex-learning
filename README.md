@@ -4,17 +4,17 @@ A public record of my hands-on Linux, Git, Shell/Bash, and Python practice throu
 
 ## Progress
 
-Latest sync: 2027-01-01 (IST). The live public profile snapshot (131 learning days) and certificate-confirmed course completion are tracked separately.
+Latest sync: 2027-01-02 (IST). The live public profile snapshot (131 learning days) and certificate-confirmed course completion are tracked separately.
 
 | Metric | Status |
 |---|---:|
 | Total LabEx completion events (including repeated practice; public snapshot) | 110 |
 | Distinct LabEx labs completed | Not yet verified |
-| Documented activity entries in this repository | 47 |
+| Documented activity entries in this repository | 48 |
 | Skills acquired | 125 |
 | Badges earned | 12 |
 | Course certificates earned (confirmed) | 3 |
-| NumPy for Beginners | 8/8 — certificate-confirmed |
+| NumPy for Beginners | 8/8 — public course and certificate confirmed |
 | Learning areas documented | 4 |
 | Lab Master badge | Pending |
 
@@ -36,7 +36,7 @@ Repository initialization, staging and commits, staged diff inspection, branchin
 Variables, command substitution, arithmetic, command-line arguments, conditional logic, arrays, simple inventory-style scripting, executable scripts, and basic Bash program structure.
 
 ### Python
-Practical functions and data structures through the final Quick Start with Python challenge; NumPy array creation, indexing, tabular data import, data types, broadcasting, copies and views, structured arrays, and universal functions. Targeted revision of Euclidean distance, vector quantization, string formatting and reduction axes. Recent Python practice also covers VS Code, simple program writing/debugging, and character encoding. Python OOP revision is planned before progressing to Pandas.
+Practical functions and data structures through the final Quick Start with Python challenge; NumPy array creation, indexing, tabular data import, data types, broadcasting, copies and views, structured arrays, and universal functions. Targeted revision of Euclidean distance, vector quantization, string formatting and reduction axes. The historical SymPy lab covers symbolic mathematics and linear equations. Recent Python practice also covers VS Code, simple program writing/debugging, and character encoding. Python OOP revision is planned before progressing to Pandas.
 
 ## Certificates
 
@@ -44,7 +44,7 @@ Practical functions and data structures through the final Quick Start with Pytho
 - Quick Start with Python — issued 2026-12-30.
 - NumPy for Beginners — issued 2027-01-01.
 
-The NumPy course certificate confirms 8/8 labs completed; an earlier public course snapshot reported 88% (7/8), so the certificate is the completion evidence and the public aggregate counters remain as observed.
+The NumPy course certificate confirms 8/8 labs completed, and the public course listing now displays 100%. All three certificates are listed on the public profile. See the [January 2 sync report](progress/daily/2027-01-02.md) for the latest course progress.
 
 ## Repository Structure
 
@@ -76,13 +76,15 @@ labex-learning/
 │       ├── 44-numpy-universal-functions.md
 │       ├── 45-use-vs-code-for-python-development.md
 │       ├── 46-write-a-simple-python-program.md
-│       └── 47-character-encoding-in-python.md
+│       ├── 47-character-encoding-in-python.md
+│       └── 48-introduction-to-sympy-and-linear-equations.md
 └── progress/
     ├── lab-history.md
     └── daily/
         ├── 2026-12-30.md
         ├── 2026-12-31.md
-        └── 2027-01-01.md
+        ├── 2027-01-01.md
+        └── 2027-01-02.md
 ```
 
 ## Navigation
@@ -104,4 +106,4 @@ Completion dates are included only where they are documented. No dates, lab name
 
 ## Current Scope
 
-The repository currently documents activity entries 1–47 from the available history and learner-confirmed completions. The recent NumPy and Python entries are newly documented, but their first-ever completion/repeat status is not independently verified. The latest daily log is linked in the history index. Additional historical entries can be added later when their names, dates, and summaries are recovered, without duplicating known records.
+The repository currently documents activity entries 1–48 from the available history and learner-confirmed completions. The recent NumPy and Python entries and historical SymPy backfill are newly documented, but their first-ever completion/repeat status is not independently verified. The latest daily log is linked in the history index. Additional historical entries can be added later when their names, dates, and summaries are recovered, without duplicating known records.
