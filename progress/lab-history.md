@@ -2,7 +2,7 @@
 
 A navigable index of the documented LabEx activity history. Detailed notes are split by learning area under `labs/`, with one Markdown file per documented activity entry. Repeated practice is retained as a separate event, not as an additional distinct lab.
 
-**Progress accounting:** 101 account-wide completion events (including repeats), 39 repository activity entries, and an unverified account-wide distinct lab count as of the 2026-12-31 snapshot. Lab Master remains pending; the target is 100 distinct completed labs.
+**Progress accounting:** 107 account-wide completion events (including repeats), 44 repository activity entries, and an unverified account-wide distinct lab count as of the 2027-01-01 sync. Profile counts reflect the accessible public snapshot; three certificates are confirmed, including NumPy for Beginners (8/8 confirmed by certificate). Lab Master remains pending; the target is 100 distinct completed labs.
 
 ## Linux
 
@@ -63,14 +63,24 @@ A navigable index of the documented LabEx activity history. Detailed notes are s
 | 38 | [NumPy Indexing on ndarrays](../labs/python/38-numpy-indexing-on-ndarrays.md) | 2026-12-30 | Repeated practice | Repeated practice: an earlier entry for this title appears on December 26. Selecting and modifying array elements using indexing, slicing and Boolean masks. |
 | 39 | [NumPy IO Genfromtxt](../labs/python/39-numpy-io-genfromtxt.md) | 2026-12-30 | Newly completed | New course activity compared with the previous sync. Importing tabular data using NumPy's `genfromtxt`, working with delimiters, headers, column selection and missing values. |
 
+| 40 | [NumPy Data Types](../labs/python/40-numpy-data-types.md) | — (confirmed by 2026-12-31) | Newly documented; repeat status unverified | Inspect and convert array data types. |
+| 41 | [NumPy Broadcasting](../labs/python/41-numpy-broadcasting.md) | — (confirmed by 2026-12-31) | Newly documented; repeat status unverified | Compatible shapes, Euclidean distance, and nearest-vector selection. |
+| 42 | [NumPy Copies and Views](../labs/python/42-numpy-copies-and-views.md) | — (confirmed by 2027-01-01) | Newly documented; repeat status unverified | Shared memory, views and independent copies. |
+| 43 | [NumPy Structured Arrays](../labs/python/43-numpy-structured-arrays.md) | — (confirmed by 2027-01-01) | Newly documented; repeat status unverified | Mixed-type records and named fields. |
+| 44 | [NumPy Universal Functions](../labs/python/44-numpy-universal-functions.md) | — (confirmed by 2027-01-01) | Newly documented; repeat status unverified | Element-wise functions, reductions, and operator-overloading example. |
+
 ## Daily reports
 
 - [2026-12-30](daily/2026-12-30.md) — 4 verified activity events (2 repeated practice, 1 newly completed, 1 prior activity observed) and 2 course certificates.
 
+- [2026-12-31](daily/2026-12-31.md) — two learner-confirmed NumPy lab completions; exact LabEx event timestamps unavailable.
+- [2027-01-01](daily/2027-01-01.md) — three additional documented NumPy lab completions (including Copies and Views, exact activity date unknown), NumPy course certificate, OOP revision planned.
+
 ## Notes
 
-- `—` means the completion date was not available from the retained history.
+- `—` means the completion date was not available from the retained history. “Confirmed by” dates are dates of learner confirmation or certificate/course completion evidence (IST), not exact platform event dates.
 - Repeated practice does not increment the distinct-lab count. A prior activity without confirmed completion is kept separate from confirmed repeats.
 - Historical unclassified entries are not assumed to be first-ever completions.
 - Repository entry numbers identify documented events, not distinct lab IDs. For future syncs, use lab IDs/URLs when available and compare against both the history and existing entries.
 - Undocumented historical entries are intentionally omitted rather than guessed.
+- The public history currently does not expose the full event list. Newly documented labs are not assumed to be unique first-ever completions; the difference between aggregate counts and documented events is not assigned to guessed activity names or retries.
